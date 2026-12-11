@@ -1,0 +1,10 @@
+{
+  "description": "Instructors can manage student rosters, record class attendance, and review saved sessions with dynamic summaries and light or dark mode.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
